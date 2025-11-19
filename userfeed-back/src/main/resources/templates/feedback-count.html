@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Feedback Count</title>
+</head>
+<body>
+<h1>Total Feedback Submitted</h1>
+
+<h2 th:text="'Patients given feedback: ' + ${count}"></h2>
+
+<a href="/home">Back to Home</a>
+</body>
+</html>

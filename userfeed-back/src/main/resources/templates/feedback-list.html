@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>My Feedback</title>
+</head>
+<body>
+
+<h2>Your Feedback</h2>
+
+<ul>
+    <li th:each="fb : ${feedbackList}">
+        <span th:text="${fb.message}"></span>
+    </li>
+</ul>
+
+<a href="/feedback/form">Add More</a> |
+<a href="/logout">Logout</a>
+
+</body>
+</html>
